@@ -1,0 +1,518 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#6b0f2a">
+<title>Vinarija Brajović</title>
+<meta name="description" content="Vinarija Brajović, porodična vinarija iz Jelenka kod Danilovgrada, Crna Gora. Vranac, kratošija, tamjanika, chardonnay, merlot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}img{max-width:100%}
+/* VOICE occasion: a winery's own site, calm and elegant
+   IDEA a wine label and cellar book: deep wine fields, gold rules, leaf green
+   PICTURE full-bleed vineyard photo slot (drawn vineyard until a photo is added)
+   COLOUR white ground, wine #6b0f2a dominant, leaf #55652a support, gold #b8862b accent
+   TYPE Cormorant Garamond display + Work Sans text
+   LAYOUT laptop: hero full width, name on wine block in corner; phone: stacked, picture first */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140a0d);--ink:light-dark(#1d1215,#f3e9ea);--soft:light-dark(#6d5a5e,#c2aeb2);--wine:light-dark(#6b0f2a,#8e1d3c);--wine2:light-dark(#f6ecee,#241318);--leaf:light-dark(#55652a,#93a65a);--gold:light-dark(#b8862b,#d9a948);--line:light-dark(#e6d8db,#3a2329);--card:light-dark(#fff,#1d1014)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(34px,5vw,48px);color:var(--wine)}
+h3{font-size:26px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,6vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--wine);color:#fff;padding:10px max(5vw,16px)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--wine);z-index:21}
+nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav .logo{font:400 32px/1.1 "Great Vibes","Dancing Script","Brush Script MT",cursive;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+.slot{position:relative;margin:0;overflow:hidden;background:var(--wine2)}
+.slot>svg,.slot>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slot .ed{position:absolute;inset:auto 10px 10px auto;display:flex;gap:6px;z-index:2}
+.hero{position:relative}
+.hero .slot{height:min(72svh,640px);min-height:380px}
+.hero .plate{position:absolute;left:max(5vw,16px);bottom:-40px;background:var(--wine);color:#fff;padding:28px 32px;max-width:560px;border-top:3px solid var(--gold)}
+.hero h1{font:400 clamp(52px,8vw,88px)/1.1 "Great Vibes","Dancing Script","Brush Script MT",cursive;letter-spacing:0}
+.hero .plate p{font-size:18px;margin:10px 0 18px;opacity:.92}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border:1px solid var(--gold);background:var(--gold);color:#1d1215;font:600 15px "Work Sans",sans-serif;cursor:pointer;text-decoration:none;border-radius:2px}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-top:clamp(80px,9vw,120px)}
+.about .slot{aspect-ratio:4/5}
+.about .lead{font-size:20px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+.facts b{display:block;font:600 36px "Cormorant Garamond",serif;color:var(--wine)}
+.facts span{font-size:14px;color:var(--soft)}
+.wines{background:var(--wine2)}
+.grid4{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:28px}
+.wine h3{font-size:23px}
+@media(max-width:1180px){.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.wine{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.wine .slot{aspect-ratio:3/4}
+.wine .t{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.wine .sort{font-size:14px;color:var(--leaf);font-weight:600}
+.wine .d{font-size:15px;color:var(--soft);flex:1;margin-top:6px}
+.wine .pr{font:600 24px "Cormorant Garamond",serif;color:var(--wine);white-space:nowrap}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:stretch}
+.visit .slot{min-height:360px}
+.offer{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
+.offer b{font-weight:600}
+.offer span{color:var(--soft);font-size:15px}
+.offer .pr{font:600 22px "Cormorant Garamond",serif;color:var(--wine);white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+.gal .slot{aspect-ratio:1}
+.contact{background:var(--wine);color:#fff}
+.contact h2{color:#fff}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
+.cgrid h3{color:var(--gold);font-size:22px;margin-bottom:6px}
+footer{padding:18px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+.note{font-size:13px;color:var(--soft)}
+/* edit + manager */
+.adminbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;background:#1d1215;color:#fff;display:flex;gap:6px;padding:6px;border-radius:999px;box-shadow:0 6px 20px #0004;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 24px)}
+.adminbar{flex-wrap:nowrap}
+.adminbar button{min-height:40px;border:0;border-radius:999px;padding:0 11px;white-space:nowrap;font:600 14px "Work Sans",sans-serif;background:transparent;color:#fff;cursor:pointer}
+.adminbar button.on{background:var(--gold);color:#1d1215}
+.adminbar button.save{background:#3f8f4e}
+body.edit [data-k]{outline:1px dashed var(--gold);outline-offset:3px;cursor:text}
+.ebtn{min-height:36px;padding:0 12px;border:0;border-radius:2px;background:#1d1215e6;color:#fff;font:600 13px "Work Sans",sans-serif;cursor:pointer}
+.mgr{background:var(--bg);border-top:6px solid var(--gold)}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:20px;align-items:start}
+.panel{border:1px solid var(--line);background:var(--card);padding:20px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;font:16px "Work Sans",sans-serif;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px}
+textarea{min-height:84px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{border:1px solid var(--line);background:var(--wine2);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer}
+.chip:hover{border-color:var(--gold)}
+.post{border:1px solid var(--line);background:var(--card);max-width:440px}
+.post .ph{display:flex;align-items:center;gap:10px;padding:10px 12px;font-weight:600;font-size:14px}
+.post .av{width:32px;height:32px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:600 16px "Cormorant Garamond",serif}
+.post .slot{aspect-ratio:1}
+.post .pt{padding:12px;font-size:15px;white-space:pre-wrap}
+.post .tags{color:#2a6bb3;padding:0 12px 12px;font-size:14px}
+.tip{font-size:14px;color:var(--soft);margin-top:10px;border-left:3px solid var(--leaf);padding-left:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.plan{margin-top:12px}
+.pi{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;border-top:1px solid var(--line);padding:10px 0}
+.pi .dt{font:600 20px "Cormorant Garamond",serif;color:var(--wine);white-space:nowrap}
+.pi .st{font-size:13px;color:var(--soft)}
+.pi.done .tt{text-decoration:line-through;opacity:.6}
+.status{font-size:14px;color:var(--soft);min-height:20px;margin-top:8px}
+.kfig{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;margin:20px 0 4px}
+.kfig div{border-top:3px solid var(--line);padding-top:8px}
+.kfig b{display:block;font:600 clamp(30px,4vw,42px)/1.1 "Cormorant Garamond",serif;white-space:nowrap}
+.kfig span{font-size:14px;color:var(--soft)}
+.kfig .in{border-color:var(--leaf)}.kfig .in b{color:var(--leaf)}
+.kfig .out{border-color:var(--wine)}.kfig .out b{color:var(--wine)}
+.kfig .net{border-color:var(--gold)}
+.ktype{display:flex;gap:16px;margin-top:8px}
+.ktype label{display:flex;align-items:center;gap:6px;margin:0;font-weight:500}
+.ktype input{width:auto}
+.kc{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px;margin:8px 0}
+.kc .bar{height:14px;background:var(--wine2)}
+.kc .bar i{display:block;height:100%}
+.kc .v{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ktab{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+.ktab th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;border-bottom:1px solid var(--line);padding:8px 6px}
+.ktab td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+.ktab .a{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.ktab .a.p{color:var(--leaf)}.ktab .a.r{color:var(--wine)}
+.ktab .x{border:0;background:none;color:var(--soft);cursor:pointer;min-height:36px;font-size:13px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft);font-size:13px}.ktab .a{text-align:right}}
+.citem{display:grid;grid-template-columns:minmax(0,1fr) 4.5em 6em auto;gap:6px;margin-top:6px;align-items:center}
+.citem input,.citem select{padding:8px}
+.citem .x{border:0;background:none;color:var(--soft);font-size:20px;cursor:pointer;min-width:32px;min-height:40px}
+.ctot{margin-top:14px;font-size:18px}.ctot b{font:600 26px "Cormorant Garamond",serif;color:var(--wine)}
+.cl{border-top:1px solid var(--line);padding:10px 0}
+.cl summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;cursor:pointer;list-style:none;align-items:center}
+.cl summary::-webkit-details-marker{display:none}
+.cl .nm{font-weight:600}.cl .sub{font-size:13px;color:var(--soft)}
+.cl .debt{font:600 20px "Cormorant Garamond",serif;white-space:nowrap;text-align:right}
+.cl .debt.red{color:var(--wine)}.cl .debt.ok{color:var(--leaf);font-size:16px}
+.sale{background:var(--wine2);padding:10px 12px;margin-top:8px;font-size:14px}
+.sale .hd{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:600}
+.sale ul{margin:6px 0;padding-left:18px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:0 16px}
+.pay{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.pay input{width:7em;padding:6px}
+.vpics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.vpics button{position:relative;aspect-ratio:1;padding:0;border:2px solid transparent;background:var(--wine2) center/cover;cursor:pointer;border-radius:2px}
+.vpics button.on{border-color:var(--gold)}
+.vpics button span{position:absolute;top:4px;left:4px;background:var(--gold);color:#1d1215;font:600 12px "Work Sans",sans-serif;border-radius:999px;min-width:20px;height:20px;display:none;place-items:center}
+.vpics button.on span{display:grid}
+.vstage{display:flex;flex-direction:column;align-items:center;gap:10px;position:sticky;top:70px}
+.vstage canvas,.vstage video{max-width:100%;max-height:560px;background:#1d1215;border-radius:4px}
+.vslide{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:center;margin-top:6px}
+.vslide i{width:44px;height:44px;background:center/cover;display:block}
+@media(max-width:420px){.citem{grid-template-columns:minmax(0,1fr) 3.8em 5.2em auto}}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.mgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.about,.visit,.cgrid{grid-template-columns:minmax(0,1fr)}.hero .plate{position:relative;left:0;bottom:0;max-width:none;padding:22px max(5vw,16px)}.about{padding-top:40px}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:not(.logo){font-size:14px}nav .wrap{gap:12px}nav .logo{font-size:30px;width:100%}.hero .slot{height:52svh;min-height:300px}}
+@media(max-width:420px){.adminbar{gap:2px;padding:5px}.adminbar button{padding:0 9px;font-size:13px}.grid4{grid-template-columns:minmax(0,1fr)}.facts b{font-size:30px}}
+</style>
+</head><body>
+<nav><div class="wrap"><span class="logo" data-k="logo">Brajović</span><a href="#vina">Vina</a><a href="#posjeta">Posjeta</a><a href="#galerija">Galerija</a><a href="#kontakt">Kontakt</a></div></nav>
+
+<header class="hero">
+  <figure class="slot" data-slot="hero" data-art="vineyard"></figure>
+  <div class="plate">
+    <h1 data-k="name">Vinarija Brajović</h1>
+    <p data-k="tagline">Porodična vinarija u Bjelopavlićkoj ravnici kod Danilovgrada. Vino iz naših vinograda, od berbe do čaše.</p>
+    <a class="btn" href="#posjeta">Zakažite degustaciju</a>
+  </div>
+</header>
+
+<section class="band"><div class="wrap about">
+  <div>
+    <h2 data-k="aboutT">Porodična tradicija</h2>
+    <p class="lead" data-k="aboutLead">Vinogradi su u vlasništvu porodice Brajović, a pravljenje vina je kod nas porodična tradicija.</p>
+    <p data-k="aboutP">U Jelenku kod Danilovgrada, u dolini Zete, gajimo crnogorske sorte vranac i kratošiju, uz tamjaniku, chardonnay i merlot. Naša vina dolaze u linijama Legat, Stima, Bonazza, Allegro, Porat, Mia i Kolos. Svaka boca nosi ukus našeg kraja: tople dane, svježe noći i strpljenje u podrumu.</p>
+    <div class="facts">
+      <div><b data-k="f1">10</b><span data-k="f1l">vina u ponudi</span></div>
+      <div><b data-k="f2">4,0</b><span data-k="f2l">prosječna ocjena na Vivinu</span></div>
+      <div><b data-k="f3">Zeta</b><span data-k="f3l">dolina naših vinograda</span></div>
+    </div>
+  </div>
+  <figure class="slot" data-slot="about" data-art="grapes"></figure>
+</div></section>
+
+<section class="band wines" id="vina"><div class="wrap">
+  <h2 data-k="winesT">Naša vina</h2>
+  <div class="grid4" id="wineGrid"></div>
+</div></section>
+
+<section class="band" id="posjeta"><div class="wrap visit">
+  <figure class="slot" data-slot="visit" data-art="cellar"></figure>
+  <div>
+    <h2 data-k="visitT">Posjetite nas</h2>
+    <p class="lead" data-k="visitLead" style="color:var(--soft);font-size:18px">Šetnja kroz vinograd, obilazak podruma i degustacija uz domaći sir i pršut.</p>
+    <div class="offer"><div><b data-k="o1">Klasična degustacija</b><br><span data-k="o1d">4 vina, sir i hljeb, oko 1 sat</span></div><span class="pr" data-k="o1p">15 €</span></div>
+    <div class="offer"><div><b data-k="o2">Degustacija s obilaskom</b><br><span data-k="o2d">6 vina, vinograd i podrum, oko 2 sata</span></div><span class="pr" data-k="o2p">25 €</span></div>
+    <div class="offer"><div><b data-k="o3">Grupe i proslave</b><br><span data-k="o3d">Rođendani, firme i svadbe, po dogovoru</span></div><span class="pr" data-k="o3p">na upit</span></div>
+    <p class="note" data-k="visitNote" style="margin-top:12px">Radimo od srijede do nedjelje, 11–19 h. Najavite se dan ranije.</p>
+  </div>
+</div></section>
+
+<section class="band" id="galerija" style="padding-top:0"><div class="wrap">
+  <h2 data-k="galT">Galerija</h2>
+  <div class="gal">
+    <figure class="slot" data-slot="g1" data-art="vineyard2"></figure>
+    <figure class="slot" data-slot="g2" data-art="glass"></figure>
+    <figure class="slot" data-slot="g3" data-art="cellar"></figure>
+    <figure class="slot" data-slot="g4" data-art="grapes"></figure>
+    <figure class="slot" data-slot="g5" data-art="bottle:#6b0f2a"></figure>
+    <figure class="slot" data-slot="g6" data-art="vineyard"></figure>
+  </div>
+</div></section>
+
+<section class="band contact" id="kontakt"><div class="wrap">
+  <h2 data-k="contactT">Kontakt</h2>
+  <div class="cgrid">
+    <div><h3>Adresa</h3><p data-k="addr">Jelenak, 81410 Danilovgrad, Crna Gora</p></div>
+    <div><h3>Telefon i e-pošta</h3><p data-k="phone">+382 67 555 012</p><p data-k="mail">vinarijab@gmail.com</p></div>
+    <div><h3>Pratite nas</h3><p data-k="social">Instagram: <a href="https://www.instagram.com/vinarija_brajovic/">@vinarija_brajovic</a></p></div>
+  </div>
+</div></section>
+<footer><span data-k="foot">© Vinarija Brajović</span><br><span class="note" id="sampleNote">Cijene degustacija, radno vrijeme i telefon su primjer. Vlasnik ih mijenja u režimu uređivanja.</span></footer>
+
+
+
+
+<div class="adminbar" id="adminbar" hidden>
+  <button id="bEdit" type="button">Uredi</button>
+  <button id="bKup" type="button">Kupci</button>
+  <button id="bMgr" type="button">Objave</button>
+  <button id="bKnj" type="button">Knjige</button>
+  <button id="bSave" class="save" type="button" hidden>Sačuvaj promjene</button>
+</div>
+
+
+<script type="application/json" id="state">{"text": {}, "img": {"hero": "img/hero.jpg", "about": "img/about.jpg", "visit": "img/visit.jpg", "w0": "img/vv6.jpg", "w1": "img/vv1.jpg", "w2": "img/vv3.jpg", "w3": "img/vv7.jpg", "w4": "img/vv5.jpg", "w5": "img/vv2.jpg", "w6": "img/vv4.jpg", "w7": "img/porat.jpg", "g1": "img/g1.jpg", "g2": "img/g2.jpg", "g3": "img/g3.jpg", "g4": "img/g4.jpg", "g5": "img/g5.jpg", "g6": "img/g6.jpg"}, "wines": null}</script>
+<script>
+{
+/* ---------- lokalni sloj: radi bez interneta ---------- */
+const LDB=(()=>{
+  const subs={};let quiet=false;
+  const raw=c=>{try{return JSON.parse(localStorage.getItem('bj_'+c)||'{}')}catch{return {}}};
+  const load=c=>{const o=raw(c),r={};for(const k in o)if(!o[k]._del)r[k]=o[k];return r};
+  const save=(c,o)=>{localStorage.setItem('bj_'+c,JSON.stringify(o));if(!quiet){if(c!=='plan'&&typeof folderSyncSoon==='function')folderSyncSoon();if(typeof cloudSyncSoon==='function')cloudSyncSoon()}(subs[c]||[]).forEach(f=>{try{f()}catch(e){console.log(e)}})};
+  const snap=(c,f,dir)=>{const o=load(c);const docs=Object.entries(o).map(([id,d])=>({id,data:()=>d}));if(f)docs.sort((a,b)=>{const x=a.data()[f],y=b.data()[f];return (x>y?1:x<y?-1:0)*(dir==='desc'?-1:1)});return {docs}};
+  const watch=(c,f,dir,cb)=>{const run=()=>cb(snap(c,f,dir));(subs[c]=subs[c]||[]).push(run);run()};
+  const col=c=>({
+    add:async d=>{const o=raw(c);const id=Date.now().toString(36)+Math.random().toString(36).slice(2,7);o[id]=Object.assign(JSON.parse(JSON.stringify(d)),{_u:Date.now()});save(c,o);return {id}},
+    orderBy:(f,dir)=>({onSnapshot:cb=>watch(c,f,dir,cb)}),
+    onSnapshot:cb=>watch(c,null,null,cb)});
+  return {collection:col,
+    doc:p=>{const[c,id]=p.split('/');return {
+      update:async d=>{const o=raw(c);if(o[id]&&!o[id]._del){Object.assign(o[id],JSON.parse(JSON.stringify(d)),{_u:Date.now()});save(c,o)}},
+      delete:async()=>{const o=raw(c);o[id]={_del:1,_u:Date.now()};save(c,o)}}},
+    dump:c=>load(c),restore:(c,o)=>{const now=Date.now();const r=raw(c);for(const k in r)if(!o[k])r[k]={_del:1,_u:now};for(const k in o)r[k]=Object.assign({},o[k],{_u:now});save(c,r)},
+    raw,setRaw:(c,o)=>{quiet=true;try{save(c,o)}finally{quiet=false}}};
+})();
+function b64(blob){return new Promise((r,j)=>{const f=new FileReader();f.onload=()=>r(String(f.result).split(',')[1]);f.onerror=j;f.readAsDataURL(blob)})}
+const SAVER={save:async({filename,data})=>{
+  const blob=data instanceof Blob?data:new Blob([data],{type:/\.csv$/.test(filename)?'text/csv':/\.json$/.test(filename)?'application/json':'application/octet-stream'});
+  if(window.Android&&Android.saveFile){const ok=Android.saveFile(filename,(blob.type||'application/octet-stream').split(';')[0],await b64(blob));if(!ok)throw {code:'failed'};return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=filename;document.body.append(a);a.click();a.remove();
+}};
+async function copyText(t){if(window.Android&&Android.copy){Android.copy(t);return}await navigator.clipboard.writeText(t)}
+let ORIG_IMG={};const ORIG_FILE={"hero": "img/hero.jpg", "about": "img/about.jpg", "visit": "img/visit.jpg", "w0": "img/vv6.jpg", "w1": "img/vv1.jpg", "w2": "img/vv3.jpg", "w3": "img/vv7.jpg", "w4": "img/vv5.jpg", "w5": "img/vv2.jpg", "w6": "img/vv4.jpg", "w7": "img/porat.jpg", "g1": "img/g1.jpg", "g2": "img/g2.jpg", "g3": "img/g3.jpg", "g4": "img/g4.jpg", "g5": "img/g5.jpg", "g6": "img/g6.jpg"};
+function idb(){return new Promise((r,j)=>{const q=indexedDB.open('brajovic',1);q.onupgradeneeded=()=>q.result.createObjectStore('img');q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)})}
+async function idbPut(k,v){const d=await idb();return new Promise((r,j)=>{const t=d.transaction('img','readwrite');t.objectStore('img').put(v,k);t.oncomplete=r;t.onerror=()=>j(t.error)})}
+async function idbDel(k){const d=await idb();return new Promise(r=>{const t=d.transaction('img','readwrite');t.objectStore('img').delete(k);t.oncomplete=r;t.onerror=r})}
+async function loadCustomImgs(){
+  ORIG_IMG={...S.img};
+  try{const d=await idb();await new Promise(r=>{const t=d.transaction('img','readonly');const st=t.objectStore('img');const q=st.openCursor();q.onsuccess=()=>{const c=q.result;if(c){S.img[c.key]=URL.createObjectURL(c.value);c.continue()}else r()};q.onerror=r})}catch(e){console.log(e)}
+}
+
+/* ---------- šabloni tekstova (umjesto Claude-a) ---------- */
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+function topicKind(t){t=t.toLowerCase();
+  if(/bo[žz]i[ćc]|poklon|praznik|praznič/.test(t))return 'bozic';
+  if(/nov[ao]\s*godin|do[čc]ek|silvest/.test(t))return 'novagod';
+  if(/degust|posjet|obilaz/.test(t))return 'degust';
+  if(/predstav|novo vino|nova berba|novi/.test(t))return 'novo';
+  if(/podrum|pri[čc]a|tradic|porodic/.test(t))return 'prica';
+  if(/akcij|popust|%|sni[žz]/.test(t))return 'akcija';
+  if(/ru[čc]ak|ve[čc]er|uz koje|jelo|hrana/.test(t))return 'hrana';
+  if(/berb|grož|vinograd|lj?eto|prolje/.test(t))return 'vinograd';
+  return 'opste'}
+const T={
+  bozic:{o:['Tražite poklon koji se pamti?','Praznici su bolji uz dobro vino.','Poklonite dio Bjelopavlićke ravnice.'],m:['Naš praznični paket pakujemo s pažnjom, iz porodične vinarije u Jelenku.','Vino iz naših vinograda je poklon za porodicu, prijatelje i poslovne partnere.','Za praznike smo pripremili vina koja okupljaju za stolom.'],k:['Naručite na vrijeme i obradujte one koje volite.','Pišite nam u poruci i rezervišite svoj paket.','Javite se za narudžbu, broj paketa je ograničen.']},
+  novagod:{o:['Dočekajte Novu godinu uz čašu našeg vina.','Posljednja noć u godini zaslužuje posebno vino.','Nazdravimo novoj godini!'],m:['Za novogodišnji sto preporučujemo vina iz naše porodične vinarije.','Od pjenušavog raspoloženja do punog vranca, imamo vino za svaku zdravicu.','Hvala vam što ste ove godine bili uz nas.'],k:['Naručite na vrijeme za doček.','Pišite nam za preporuku i narudžbu.','Sretna Nova godina od porodice Brajović!']},
+  degust:{o:['Dođite na degustaciju u naš vinograd.','Vino je najljepše probati tamo gdje nastaje.','Pozivamo vas na degustaciju.'],m:['Šetnja kroz vinograd, obilazak podruma i degustacija naših vina u Jelenku kod Danilovgrada.','Probajte naša vina uz priču o porodičnoj tradiciji i pogled na ravnicu.','Idealno za društvo, porodicu i poslovne grupe.'],k:['Rezervišite termin porukom ili telefonom.','Najavite se dan ranije, čekamo vas.','Pišite nam i dogovorimo termin.']},
+  novo:{o:['Predstavljamo novo vino!','Stiglo je nešto novo iz našeg podruma.','Novo vino, ista porodična tradicija.'],m:['Nastalo je u našim vinogradima u dolini Zete, s pažnjom od berbe do flaše.','Spremno je za vaš sto i prve zdravice.','Radujemo se da ga probate i podijelite utiske.'],k:['Javite se za narudžbu.','Probajte ga kod nas ili naručite porukom.','Pišite nam koje vino da vam spremimo.']},
+  prica:{o:['Iza svake boce stoji jedna porodica.','Vino se kod nas pravi s pažnjom i strpljenjem.','Dobro vino počinje u vinogradu.'],m:['Vinogradi u Jelenku su u vlasništvu porodice Brajović, a pravljenje vina je naša porodična tradicija.','Od rezidbe do berbe, svaki korak radimo s ljubavlju prema ovoj zemlji.','Bjelopavlićka ravnica daje našim vinima njihov karakter.'],k:['Hvala što ste dio naše priče.','Pratite nas za još priča iz vinograda.','Dođite i upoznajte nas.']},
+  akcija:{o:['Posebna ponuda za vas!','Akcija koju ne treba propustiti.','Sad je pravo vrijeme da napunite vinski ormar.'],m:['Izabrana vina iz naše porodične vinarije po posebnoj cijeni.','Ponuda važi kratko, dok traju zalihe.','Iskoristite priliku i probajte vino koje još niste.'],k:['Pišite nam porukom za narudžbu.','Javite se na vrijeme.','Naručite danas.']},
+  hrana:{o:['Koje vino uz koje jelo?','Dobar ručak traži dobro vino.','Savršen par za vaš sto.'],m:['Vranac uz meso sa roštilja i zrele sireve, tamjanika i chardonnay uz ribu i lagana jela.','Kratošija je odlična uz domaću kuhinju, a rosé uz druženje i lagana predjela.','Pitajte nas za preporuku, rado ćemo pomoći da izaberete.'],k:['Pišite nam za preporuku.','Prijatno i živjeli!','Naručite vino za vaš sledeći ručak.']},
+  vinograd:{o:['Pozdrav iz našeg vinograda!','Ovako izgleda dom naših vina.','Dobro jutro iz Bjelopavlićke ravnice.'],m:['Loza raste pod planinom, u dolini Zete, gdje sunce i vrijeme rade svoj posao.','Svaki grozd je obećanje dobrog vina.','Ovdje počinje svaka boca koju otvorite.'],k:['Dođite da nas posjetite.','Pratite nas za još kadrova iz vinograda.','Uskoro u vašoj čaši.']},
+  opste:{o:['Vino iz naše porodice za vašu.','Porodična vinarija iz Danilovgrada.','Uživajte u vinu iz Bjelopavlićke ravnice.'],m:['Pravimo vina od vranca, kratošije, tamjanike, chardonnaya i merlota iz naših vinograda u Jelenku.','Svaka boca nosi priču naše porodice i našeg kraja.','Biramo kvalitet, strpljenje i tradiciju.'],k:['Pišite nam za narudžbu.','Javite se, rado ćemo vam preporučiti vino.','Živjeli!']}};
+const TAGS={bozic:'#bozic #praznici #poklon #vinokaopoklon',novagod:'#novagodina #docek #zdravica',degust:'#degustacija #vinskaruta #vinskiturizam',novo:'#novovino #novaberba',prica:'#porodicnavinarija #tradicija',akcija:'#akcija #ponuda',hrana:'#vinoihrana #gastro',vinograd:'#vinograd #priroda',opste:'#vino #uzivanje'};
+function wineMentioned(t){const l=t.toLowerCase();let best=null,bs=0;W.forEach(w=>{const n=w.n.toLowerCase();const words=n.split(/\s+/).filter(x=>x.length>2&&!/^\d+$/.test(x));let sc=0;words.forEach(x=>{if(l.includes(x.slice(0,Math.max(4,x.length-1))))sc++});if(l.includes(n))sc+=10;if(sc>bs||(sc>0&&sc===bs&&w.n.length<best.n.length)){bs=sc;best=w}});return bs>0?best:null}
+function tplPost(){
+  const type=$('#g_type').value,topic=$('#g_topic').value,det=$('#g_det').value.trim(),tone=$('#g_tone').value;
+  const k=topicKind(topic),b=T[k],w=wineMentioned(topic+' '+det);
+  const em=/Veseo/.test(tone)?rnd(['🍷','🥂','✨']):/Elegant/.test(tone)?'':'🍷';
+  let lines=[rnd(b.o)+(em?' '+em:''),'',rnd(b.m)];
+  if(w)lines.push(`${w.n}: ${w.d}`);
+  if(det)lines.push('',det);
+  lines.push('',rnd(b.k));
+  if(/Kratak/.test(tone))lines=[rnd(b.o),w?w.n+'.':'',det,rnd(b.k)].filter(Boolean);
+  let text=lines.join('\n').replace(/\n{3,}/g,'\n\n').trim();
+  let naslov='';
+  if(/reklama/i.test(type))naslov=(w?w.n+' · ':'')+rnd(['Vinarija Brajović','Porodična vinarija iz Danilovgrada','Vino iz Bjelopavlićke ravnice']);
+  if(/story/i.test(type))text=[rnd(b.o),/%|akcij|popust/i.test(topic)?topic:(w?w.n:''),det.split(/[.!]/)[0],'👉 Pišite nam u poruci'].filter(Boolean).join('\n\n');
+  if(/Reels/i.test(type))text=`Kadar 1 (0–3 s): Vinograd u ravnici pred planinom. Tekst: „${rnd(b.o)}“\nKadar 2 (3–7 s): Ruke beru grožđe ili sipanje vina u čašu.\nKadar 3 (7–11 s): ${w?'Boca '+w.n+' izbliza.':'Boce naših vina izbliza.'} Tekst: „${(w?w.n:'Vinarija Brajović')}“\nKadar 4 (11–15 s): Zdravica u društvu. Tekst: „${rnd(b.k)}“\n\nOpis ispod videa:\n${rnd(b.m)}${det?' '+det:''}`;
+  const tags=`${TAGS[k]} #vinarijabrajovic #brajovic #vino #crnagora #montenegro #danilovgrad #vranac #montenegrowine`;
+  const tip={bozic:'Slikajte boce uz praznični ukras pri toploj svjetlosti; objavite oko 19 h.',novagod:'Čaše i boca na stolu sa svjećicama; objavite 2–3 dana prije dočeka, uveče.',degust:'Fotografija vinograda ili stola s čašama; objavite četvrtkom ili petkom popodne.',novo:'Boca izbliza na čistoj pozadini, pa ista boca u vinogradu; objavite oko 19 h.',prica:'Fotografija ruku, lozе ili podruma; objavite nedjeljom pre podne.',akcija:'Boca sa jasnom cijenom na slici; objavite u utorak ili srijedu uveče.',hrana:'Boca i čaša uz jelo na stolu; objavite pred ručak ili oko 18 h.',vinograd:'Vinograd u zlatnom satu, pri zalasku; objavite uveče.',opste:'Vaša najljepša fotografija vinograda ili boca; objavite oko 19 h.'}[k];
+  return {tekst:text,hashtagovi:tags,naslov_reklame:naslov,savjet:tip};
+}
+function tplVideo(){
+  const topic=$('#v_topic').value,k=topicKind(topic),b=T[k],w=wineMentioned(topic);
+  const per={hero:['Iz srca Bjelopavlićke ravnice','Ovdje sve počinje','Naš vinograd pod planinom'],about:['Grozd po grozd','Brano s pažnjom','Ukus našeg kraja'],visit:['Porodična tradicija','Strpljenje i ljubav','Red po red loze'],
+    g1:['Priroda nam se smiješi','Poslije kiše dolazi berba'],g2:['Svježe i mirisno','Bijelo grožđe, puno sunca'],g3:['Sunce, zemlja, loza','Dolina Zete'],g4:['Zlatni sat u vinogradu','Kraj dana, početak vina'],g5:['Legat, naš ponos','Vino za posebne trenutke'],g6:['Svaki red ima priču','Iz vinograda u čašu']};
+  const n=vSel.length;const out=vSel.map((s,i)=>{
+    if(s[0]==='w'){const ww=W[+s.slice(1)];return ww?ww.n:'Naše vino'}
+    if(i===n-1&&w)return w.n;
+    if(i===0)return rnd(b.o).replace(/[?!.]$/,'');
+    return rnd(per[s]||['Vinarija Brajović'])});
+  return {kadrovi:out,zavrsna:rnd(b.k).replace(/\.$/,''),opis:`${rnd(b.o)} ${rnd(b.m)} ${rnd(b.k)}\n\n${TAGS[k]} #vinarijabrajovic #vino #crnagora #montenegro #danilovgrad #vranac`};
+}
+
+/* ---------- baza u izabranom folderu (Android) ---------- */
+const FOLDER={
+  has:()=>!!(window.Android&&Android.folderName&&Android.folderName()),
+  name:()=>(window.Android&&Android.folderName)?Android.folderName():'',
+  write:(n,m,t)=>(window.Android&&Android.writeText)?Android.writeText(n,m,t):false,
+  read:n=>(window.Android&&Android.readText)?Android.readText(n):null};
+function csvCell(v){return '"'+String(v??'').replace(/"/g,'""')+'"'}
+function csvNum(n){return String(Math.round((+n||0)*100)/100).replace('.',',')}
+function buildCsvs(){
+  let cur='€';try{cur=localStorage.getItem('vin_cur')||'€'}catch{}
+  const P=LDB.dump('prodaje'),K=LDB.dump('knjige');
+  const sales=Object.values(P).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  const pr=['Datum;Kupac;Telefon;Vino;Boca;Cijena po boci;Iznos;Račun ukupno;Plaćeno;Duguje;Valuta'];
+  sales.forEach(s=>{const rest=(+s.total||0)-(+s.paid||0);(s.items||[{}]).forEach(i=>pr.push([s.date,s.kupac,s.tel,i.wine,i.qty,csvNum(i.price),csvNum((+i.qty||0)*(+i.price||0)),csvNum(s.total),csvNum(s.paid),csvNum(rest),cur].map(csvCell).join(';')))});
+  const up=['Datum uplate;Kupac;Iznos;Za kupovinu od;Valuta'];
+  sales.forEach(s=>(s.payments||[]).forEach(p=>up.push([p.date,s.kupac,csvNum(p.amount),s.date,cur].map(csvCell).join(';'))));
+  const g={};sales.forEach(s=>{const k=String(s.kupac||'').trim().toLowerCase();g[k]=g[k]||{n:s.kupac,t:'',tot:0,paid:0,b:0};g[k].tot+=+s.total||0;g[k].paid+=+s.paid||0;if(s.tel)g[k].t=s.tel;(s.items||[]).forEach(i=>g[k].b+=+i.qty||0)});
+  const du=['Kupac;Telefon;Boca ukupno;Kupljeno ukupno;Plaćeno;Duguje;Valuta'];
+  Object.values(g).sort((a,b)=>(b.tot-b.paid)-(a.tot-a.paid)).forEach(c=>du.push([c.n,c.t,c.b,csvNum(c.tot),csvNum(c.paid),csvNum(c.tot-c.paid),cur].map(csvCell).join(';')));
+  const kn=['Datum;Vrsta;Kategorija;Opis;Vino;Boca;Plaćanje;Iznos;Valuta'];
+  Object.values(K).sort((a,b)=>String(a.date).localeCompare(String(b.date))).forEach(e=>kn.push([e.date,e.type,e.cat,e.desc,e.wine,e.qty||'',e.pay,csvNum((e.type==='rashod'?-1:1)*(+e.amount||0)),cur].map(csvCell).join(';')));
+  const bom='﻿';
+  return {'prodaje.csv':bom+pr.join('\r\n'),'uplate.csv':bom+up.join('\r\n'),'dugovanja.csv':bom+du.join('\r\n'),'knjige.csv':bom+kn.join('\r\n')};
+}
+function fullBackup(){return {app:'brajovic',ver:1,date:new Date().toISOString().slice(0,10),site:JSON.parse(localStorage.getItem('bj_site')||'null'),plan:LDB.dump('plan'),knjige:LDB.dump('knjige'),prodaje:LDB.dump('prodaje')}}
+function folderSyncNow(){
+  if(!FOLDER.has())return false;
+  let ok=FOLDER.write('brajovic-baza.json','application/json',JSON.stringify(fullBackup(),null,1));
+  const c=buildCsvs();for(const n in c)ok=FOLDER.write(n,'text/csv',c[n])&&ok;
+  try{localStorage.setItem('bj_folder_last',new Date().toLocaleString('sr-Latn'))}catch{}
+  window.onFolderSync&&window.onFolderSync(ok);return ok;
+}
+let folderTimer=0;
+function folderSyncSoon(){if(!FOLDER.has())return;clearTimeout(folderTimer);folderTimer=setTimeout(folderSyncNow,1200)}
+
+/* ---------- Claude (opciono, preko interneta) ---------- */
+const AI={key(){try{return localStorage.getItem('bj_ai_key')||''}catch{return ''}},on(){try{return localStorage.getItem('bj_ai_on')!=='0'}catch{return true}}};
+async function askClaude(prompt){
+  const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':AI.key(),'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},
+    body:JSON.stringify({model:'claude-sonnet-5-5',max_tokens:1200,messages:[{role:'user',content:prompt}]})});
+  if(!r.ok)throw {status:r.status};
+  const j=await r.json();const t=(j.content||[]).map(c=>c.text||'').join('');
+  const m=t.match(/\{[\s\S]*\}/);if(!m)throw {status:0};return JSON.parse(m[0]);
+}
+function aiBase(){return `Ti si iskusan menadžer društvenih mreža za Vinariju Brajović, porodičnu vinariju iz Jelenka kod Danilovgrada (Crna Gora), u Bjelopavlićkoj ravnici. Piši na crnogorskom/srpskom, ijekavica, latinica, prirodno i toplo, bez pretjerivanja.
+Vina: ${W.map(w=>`${w.n} (${w.s}): ${w.d}`).join('; ')}
+Pravila: ne izmišljaj nagrade, recenzije ni činjenice. Jasan poziv na akciju. Najviše 2-3 emotikona. Alkohol se ne reklamira maloljetnima.`}
+async function smartPost(){
+  if(AI.key()&&AI.on()&&navigator.onLine!==false){
+    try{$('#genStatus').textContent='Claude piše objavu…';
+      return await askClaude(`${aiBase()}
+Zadatak: napiši "${$('#g_type').value}". Tema: ${$('#g_topic').value}. Detalji: ${$('#g_det').value}. Ton: ${$('#g_tone').value}.
+Za reklamu daj kratak naslov. Za Reels daj scenario po kadrovima.
+Vrati samo JSON: {"tekst": string, "hashtagovi": string (8-12), "naslov_reklame": string ili "", "savjet": string (jedna rečenica: koja fotografija i kada objaviti)}`)}
+    catch(e){aiNote(e)}}
+  return tplPost();
+}
+async function smartVideo(){
+  if(AI.key()&&AI.on()&&navigator.onLine!==false){
+    try{$('#v_status').textContent='Claude piše tekst za kadrove…';
+      const names={hero:'vinograd u ravnici pred planinom',about:'crno grožđe na lozi',visit:'red vinove loze',g1:'duga iznad vinograda',g2:'bijelo grožđe',g3:'redovi loze pod plavim nebom',g4:'zalazak sunca nad vinogradom',g5:'boce vina Legat',g6:'vinograd'};
+      const desc=vSel.map((s,i)=>`${i+1}. ${names[s]||(s[0]==='w'?'boca vina '+((W[+s.slice(1)]||{}).n||''):'fotografija vinarije')}`).join('\n');
+      const r=await askClaude(`${aiBase()}
+Pravimo kratku video reklamu. Tema: ${$('#v_topic').value}
+Kadrovi redom:
+${desc}
+Za svaki kadar kratak tekst na ekranu, najviše 6 riječi, da zajedno pričaju priču. Završna poruka najviše 6 riječi, bez telefona i adrese (dodaju se sami). Tekst objave ispod videa: 2-4 rečenice + 8 hashtagova.
+Vrati samo JSON: {"kadrovi":[tačno ${vSel.length} stringova], "zavrsna": string, "opis": string}`);
+      if(Array.isArray(r.kadrovi))return r;}
+    catch(e){aiNote(e)}}
+  return tplVideo();
+}
+function aiNote(e){const s=e&&e.status;const m=s===401?'Claude ključ nije ispravan.':s===429?'Claude je trenutno zauzet ili je potrošen kredit.':s===400?'Claude nije prihvatio zahtjev (provjerite kredit na nalogu).':'Nema veze sa Claude-om.';try{$('#genStatus').textContent=m+' Koristim šablone.';$('#v_status').textContent=m+' Koristim šablone.'}catch{}}
+
+
+/* ---------- sinhronizacija telefon <-> računar (privatni GitHub repozitorijum) ---------- */
+const SYNC_COLS=['prodaje','knjige','plan'];
+function mergeCol(a,b){const r=Object.assign({},a);for(const k in b){if(!r[k]||(+b[k]._u||0)>(+r[k]._u||0))r[k]=b[k]}return r}
+function siteLocal(){try{return JSON.parse(localStorage.getItem('bj_site')||'null')}catch{return null}}
+let cloudTimer=0,cloudBusy=false;
+function cloudCfg(){let g={};try{g=JSON.parse(localStorage.getItem('bj_gh')||'{}')}catch{}return g}
+function cloudReady(){const g=cloudCfg();return !!(g.user&&g.token&&g.data)}
+function cloudSyncSoon(){if(!cloudReady())return;clearTimeout(cloudTimer);cloudTimer=setTimeout(()=>cloudSyncNow().catch(()=>{}),4000)}
+function u8b64(s){const b=new TextEncoder().encode(s);let x='';for(let i=0;i<b.length;i+=0x8000)x+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return btoa(x)}
+function b64u8(s){const bin=atob(s.replace(/\s/g,''));const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new TextDecoder().decode(u)}
+async function cloudSyncNow(){
+  if(!cloudReady()||cloudBusy)return false;cloudBusy=true;const g=cloudCfg();const url=`https://api.github.com/repos/${encodeURIComponent(g.user)}/${encodeURIComponent(g.data)}/contents/baza.json`;
+  const H={'Authorization':'Bearer '+g.token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+  const note=t=>{try{localStorage.setItem('bj_sync_note',t)}catch{}window.onCloudSync&&window.onCloudSync(t)};
+  try{
+    for(let attempt=0;attempt<3;attempt++){
+      const r=await fetch(url,{headers:H,cache:'no-store'});let remote={},sha=null;
+      if(r.ok){const j=await r.json();sha=j.sha;try{remote=JSON.parse(b64u8(j.content||''))}catch{remote={}}}
+      else if(r.status!==404)throw {status:r.status};
+      const merged={app:'brajovic',ver:2,updated:Date.now()};
+      for(const c of SYNC_COLS){const m=mergeCol(remote[c]||{},LDB.raw(c));merged[c]=m;if(JSON.stringify(m)!==JSON.stringify(LDB.raw(c)))LDB.setRaw(c,m)}
+      const ls=siteLocal(),rs=remote.site||null;let site=ls;if(rs&&(!ls||(+rs._u||0)>(+ls._u||0))){site=rs;localStorage.setItem('bj_site',JSON.stringify(rs));window.onSiteSynced&&window.onSiteSynced()}merged.site=site;
+      const body={message:'Sinhronizacija '+new Date().toISOString(),content:u8b64(JSON.stringify(merged))};if(sha)body.sha=sha;
+      const p=await fetch(url,{method:'PUT',headers:H,body:JSON.stringify(body)});
+      if(p.ok){const d=new Date();note('Sinhronizovano '+d.toLocaleDateString('sr-Latn')+' u '+d.toLocaleTimeString('sr-Latn',{hour:'2-digit',minute:'2-digit'}));return true}
+      if(p.status!==409&&p.status!==422)throw {status:p.status};
+    }
+    throw {status:409};
+  }catch(e){const s=e&&e.status;note(s===401?'Sinhronizacija: token nije ispravan.':s===403?'Sinhronizacija: token nema dozvolu za repozitorijum podataka.':s===404?'Sinhronizacija: repozitorijum podataka nije pronađen.':'Sinhronizacija: nema interneta, pokušaću kasnije.');return false}
+  finally{cloudBusy=false}
+}
+window.addEventListener('online',()=>cloudSyncSoon());
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)cloudSyncSoon()});
+window.BJ={LDB,cloudSyncNow};
+
+const S=JSON.parse(document.getElementById('state').textContent);
+
+const $=s=>document.querySelector(s);
+const DEF_WINES=[
+ {n:"Legat Selection",s:"Crveno",d:"Naše najbolje ocijenjeno vino, iz linije Legat.",p:"na upit",c:"#3a0816"},
+ {n:"Legat Vranac Barrique",s:"Crveno, vranac, barik",d:"Vranac koji sazrijeva u hrastovom buretu. Puno i bogato, uz meso i zrele sireve.",p:"na upit",c:"#4a0c1d"},
+ {n:"Legat Vranac",s:"Crveno, vranac",d:"Crnogorski vranac iz naših vinograda u dolini Zete.",p:"na upit",c:"#5a1028"},
+ {n:"Stima Vranac",s:"Crveno, vranac, suvo",d:"Pitak vranac za svaki dan, uz roštilj i domaću kuhinju.",p:"na upit",c:"#6b0f2a"},
+ {n:"Stima Kratošija",s:"Crveno, kratošija",d:"Stara crnogorska sorta, mekana i voćna.",p:"na upit",c:"#7a1832"},
+ {n:"Bonazza Tamjanika",s:"Bijelo, tamjanika",d:"Aromatična bijela sorta, mirisna i svježa.",p:"na upit",c:"#c9b25a"},
+ {n:"Allegro Chardonnay",s:"Bijelo, chardonnay",d:"Bijelo vino puno ukusa, uz ribu, piletinu i sireve.",p:"na upit",c:"#d8c27a"},
+ {n:"Porat Merlot",s:"Crveno, merlot",d:"Mekan i zaokružen merlot, uz meso, tjesteninu i druženje.",p:"na upit",c:"#2b1a2e"},
+ {n:"Mia Rosé",s:"Roze",d:"Lagano i osvježavajuće, za tople dane i druženja.",p:"na upit",c:"#d9707e"},
+ {n:"Kolos",s:"Vinarija Brajović",d:"Pitajte nas o ovom vinu.",p:"na upit",c:"#3a0816"}];
+let W=S.wines||DEF_WINES.map(w=>({...w}));
+let edit=false,dirty=false,assets=null,artifactApi=null,canEdit=false;
+
+function seed(n){let s=n;return()=>(s=s*16807%2147483647)/2147483647}
+function art(kind){
+  const v='viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice"';
+  if(kind.startsWith('bottle')){const c=kind.split(':')[1]||'#6b0f2a';return `<svg ${v}><rect width="400" height="400" fill="#efe4e6"/><rect y="300" width="400" height="100" fill="#d9c7cb"/><ellipse cx="200" cy="352" rx="70" ry="10" fill="#0002"/><path d="M182 40h36v70c0 18 38 32 38 70v170c0 8-6 12-14 12h-84c-8 0-14-4-14-12V180c0-38 38-52 38-70z" fill="${c}"/><rect x="182" y="34" width="36" height="22" fill="#b8862b"/><rect x="152" y="210" width="96" height="90" fill="#f6efe2"/><rect x="164" y="226" width="72" height="3" fill="#b8862b"/><rect x="172" y="246" width="56" height="8" fill="${c}"/><rect x="178" y="262" width="44" height="4" fill="#8a7a6a"/><path d="M226 120c14 10 22 26 22 50v160" stroke="#fff3" stroke-width="6" fill="none"/></svg>`}
+  if(kind==='grapes'){const r=seed(7);let g='';const pts=[[200,150],[175,170],[225,170],[150,195],[200,195],[250,195],[170,222],[220,222],[195,250],[245,248],[180,278],[215,280],[198,306]];pts.forEach(([x,y])=>{const t=r();g+=`<circle cx="${x}" cy="${y}" r="26" fill="${t>.5?'#5a1a3c':'#6b2048'}"/><circle cx="${x-8}" cy="${y-9}" r="6" fill="#fff3"/>`});return `<svg ${v}><rect width="400" height="400" fill="#e9eedc"/><path d="M200 60c-10 30-6 60 0 90" stroke="#6b4a2a" stroke-width="8" fill="none"/><path d="M205 92c40-40 110-30 130 10-40 0-60 30-100 20z" fill="#55652a"/><path d="M196 100c-40-30-100-10-110 30 40-8 60 10 100-6z" fill="#6f8236"/>${g}</svg>`}
+  if(kind==='cellar'){let b='';[[90,250],[200,250],[310,250],[145,150],[255,150]].forEach(([x,y])=>{b+=`<g transform="translate(${x} ${y})"><ellipse rx="56" ry="50" fill="#7a4a26"/><ellipse rx="56" ry="50" fill="none" stroke="#3b2414" stroke-width="5"/><ellipse rx="40" ry="36" fill="none" stroke="#3b2414" stroke-width="3"/><ellipse rx="10" ry="9" fill="#3b2414"/></g>`});return `<svg ${v}><rect width="400" height="400" fill="#2a1a14"/><path d="M0 120Q200-20 400 120V0H0z" fill="#3d2a20"/><rect y="310" width="400" height="90" fill="#1c110c"/>${b}<circle cx="330" cy="70" r="14" fill="#f4c46a"/><circle cx="330" cy="70" r="40" fill="#f4c46a22"/></svg>`}
+  if(kind==='glass'){return `<svg ${v}><rect width="400" height="400" fill="#f2e8e0"/><circle cx="300" cy="90" r="50" fill="#b8862b33"/><path d="M150 80h100c0 90-10 140-50 150-40-10-50-60-50-150z" fill="#fff8" stroke="#bfa9a2" stroke-width="3"/><path d="M154 150h92c-4 50-16 74-46 80-30-6-42-30-46-80z" fill="#6b0f2a"/><rect x="196" y="230" width="8" height="90" fill="#cdbab4"/><ellipse cx="200" cy="324" rx="50" ry="10" fill="#cdbab4"/><path d="M162 92c0 40 4 70 14 90" stroke="#fff" stroke-width="5" fill="none" opacity=".7"/></svg>`}
+  const two=kind==='vineyard2';const r=seed(two?11:3);let rows='';
+  for(let i=0;i<9;i++){const y=218+i*i*2.6+i*8;rows+=`<path d="M-20 ${y}L420 ${y}" stroke="${i%2?'#3f4f1c':'#55652a'}" stroke-width="${4+i*1.6}" fill="none" stroke-dasharray="${2+i} ${3+i*0.6}"/>`}
+  return `<svg ${v}><defs><linearGradient id="sk${two?2:1}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${two?'#f3c48a':'#e9b98f'}"/><stop offset="1" stop-color="#f6e2cf"/></linearGradient></defs><rect width="400" height="400" fill="url(#sk${two?2:1})"/><circle cx="${two?90:300}" cy="120" r="34" fill="#fbe7b8"/><rect y="196" width="400" height="16" fill="#a4ae7c"/><rect y="210" width="400" height="190" fill="#7f9147"/>${rows}<g fill="#4a3220"><rect x="${two?300:70}" y="178" width="34" height="26"/><path d="M${two?296:66} 180l21-16 21 16z" fill="#8e1d3c"/></g></svg>`;
+}
+function esc(t){return String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+function renderWines(){
+  $('#wineGrid').innerHTML=W.map((w,i)=>`<article class="wine"><figure class="slot" data-slot="w${i}" data-art="bottle:${esc(w.c)}"></figure><div class="t"><span class="sort" data-w="${i}:s">${esc(w.s)}</span><h3 data-w="${i}:n">${esc(w.n)}</h3><p class="d" data-w="${i}:d">${esc(w.d)}</p><span class="pr" data-w="${i}:p">${esc(w.p)}</span></div></article>`).join('');
+}
+function renderSlot(f){
+  const id=S.img[f.dataset.slot];
+  f.innerHTML=id?`<img alt="" src="${id}">`:art(f.dataset.art||'vineyard');
+  if(edit&&assets){const d=document.createElement('div');d.className='ed';
+    const a=document.createElement('button');a.className='ebtn';a.type='button';a.textContent=id?'Promijeni sliku':'Dodaj sliku';a.onclick=()=>pick(f.dataset.slot);d.append(a);
+    if(id){const x=document.createElement('button');x.className='ebtn';x.type='button';x.textContent='Ukloni';x.onclick=async()=>{await idbDel(f.dataset.slot);S.img[f.dataset.slot]=ORIG_IMG[f.dataset.slot];if(!S.img[f.dataset.slot])delete S.img[f.dataset.slot];renderSlot(f)};d.append(x)}
+    f.append(d)}
+}
+function renderAll(){
+  renderWines();
+  document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;if(S.text[k]!=null)el.textContent=S.text[k]});
+  document.querySelectorAll('.slot[data-slot]').forEach(renderSlot);
+  setEditable();
+}
+function setEditable(){
+  document.querySelectorAll('[data-k],[data-w]').forEach(el=>{
+    if(edit){el.setAttribute('contenteditable','plaintext-only');el.dataset.k&&el.setAttribute('data-k',el.dataset.k)}else el.removeAttribute('contenteditable')});
+  document.body.classList.toggle('edit',edit);
+  document.querySelectorAll('[data-w]').forEach(el=>el.style.outline=edit?'1px dashed var(--gold)':'');
+}
+document.addEventListener('input',e=>{
+  const el=e.target;if(!edit)return;
+  if(el.dataset.k){S.text[el.dataset.k]=el.textContent;mark()}
+  else if(el.dataset.w){const[i,f]=el.dataset.w.split(':');W[+i][f]=el.textContent;mark()}
+});
+document.addEventListener('click',e=>{if(edit&&e.target.closest('a[href^="#"]')&&e.target.closest('[data-k]'))e.preventDefault()});
+function mark(){dirty=true;$('#bSave').hidden=false}
+
+let pending=null;
+function pick(slot){pending=slot;$('#fileIn').value='';$('#fileIn').click()}
+if(0)$('#fileIn').addEventListener('change',async e=>{
+  const file=e.target.files[0];if(!file||!pending)return;
+  const f=document.querySelector(`.slot[data-slot="${pending}"]`);
+  const b=f.querySelector('.ed .ebtn');if(b)b.textContent='Učitavam…';
+  try{await idbPut(pending,file);localStorage.setItem('bj_imgv_'+pending,Date.now().toString(36));S.img[pending]=URL.createObjectURL(file);renderSlot(f);fillImgSelect();if(b)b.textContent='Slika sačuvana'}
+  catch(err){if(b)b.textContent='Greška, pokušajte ponovo';console.log(err)}
+});
+
+if(0)$('#bSave').onclick=async()=>{
+  const b=$('#bSave');b.textContent='Čuvam…';b.disabled=true;
+  try{localStorage.setItem('bj_site',JSON.stringify({text:S.text,wines:W,_u:Date.now()}));cloudSyncSoon();b.textContent='Sačuvano';setTimeout(()=>{b.hidden=true;b.disabled=false;b.textContent='Sačuvaj promjene'},1500)}
+  catch(err){b.disabled=false;b.textContent=err&&err.code==='conflict'?'Neko je mijenjao istovremeno, osvježite':'Nije sačuvano, pokušajte ponovo'}
+};
+if(0)$('#bEdit').onclick=()=>{edit=!edit;$('#bEdit').classList.toggle('on',edit);$('#bEdit').textContent=edit?'Gotovo':'Uredi';renderAll()};
+if(0)$('#bMgr').onclick=()=>{const m=$('#menadzer');m.hidden=!m.hidden;$('#bMgr').classList.toggle('on',!m.hidden);if(!m.hidden){m.scrollIntoView({behavior:'smooth'});startMgr()}};
+
+function fillImgSelect(){}
+document.getElementById('adminbar').remove();$('#sampleNote').textContent='Cijene degustacija, radno vrijeme i telefon su primjer. Promijenite ih preko „Uredi“.';
+document.documentElement.style.visibility='hidden';const showPage=()=>{renderAll();document.documentElement.style.visibility=''};setTimeout(()=>{document.documentElement.style.visibility=''},2500);fetch('content.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(c=>{if(c){S.text=c.text||{};if(Array.isArray(c.wines))W=c.wines;if(c.img)S.img=Object.assign({},c.img)}showPage()}).catch(showPage);window.onSiteSynced=()=>{try{const sv=JSON.parse(localStorage.getItem('bj_site')||'null');if(sv){S.text=sv.text||{};if(sv.wines)W=sv.wines;renderAll()}}catch{}};setTimeout(()=>cloudSyncNow(),1500);
+}
+</script>
+</body></html>
